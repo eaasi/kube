@@ -5,3 +5,5 @@ This repository contains a reference configuration for bootstrapping EAASI-speci
 ## License
 
 This repository and its content are distributed under the [Apache-2.0](./LICENSE) license.
+
+Copyright (c) 2025 Yale University (unless otherwise noted).
