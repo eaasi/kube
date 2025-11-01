@@ -6,3 +6,6 @@ repo_dir := "."
 
 # Directory containing tooling configs
 config_dir := repo_dir / "configs"
+
+# Directory containing charts
+chart_dir := repo_dir / "charts"
