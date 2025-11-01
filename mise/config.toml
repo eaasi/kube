@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2025 Yale University
+# SPDX-License-Identifier: Apache-2.0
+
+# mise configuration file (https://mise.jdx.dev/configuration.html)
+
+min_version = "2025.11.0"
+
+[settings]
+task_output = "prefix"
