@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2025 Yale University
+# SPDX-License-Identifier: Apache-2.0
+
+# chart-testing configuration (https://github.com/helm/chart-testing)
+
+check-version-increment: false
+validate-maintainers: false
+remote: origin
+chart-dirs:
+  - charts
