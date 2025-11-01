@@ -1,0 +1,21 @@
+#!/usr/bin/env sh
+
+# SPDX-FileCopyrightText: 2025 Yale University
+# SPDX-License-Identifier: Apache-2.0
+
+set -o errexit
+set -o nounset
+set -o allexport
+
+#MISE description="Update component's changelog"
+
+test -f "./cliff.env" && . "./cliff.env"
+export cliff_commit_scope="{{ component }}"
+# Generate changelog...
+git cliff --config "{{ config_dir }}/cliff.toml" \
+  {{ if version == "" { "--bump" } else { "--tag \"" + component + "-" + version + "\"" } }} \
+  --tag-pattern "{{ component }}-.+" \
+  --prepend "{{ outdir }}/CHANGELOG.md" \
+  --unreleased
+# Replace repository placeholder with the real URL
+sed -i "s|<REPO-URL>|https://github.com/${GITHUB_REPO}|" "{{ outdir }}/CHANGELOG.md"
