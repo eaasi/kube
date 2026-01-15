@@ -6,6 +6,7 @@
 min_version = "2026.1.0"
 
 [tools]
+committed = "v1.1.10"
 typos = "v1.42.0"
 
 [env]

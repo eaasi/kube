@@ -1,3 +1,11 @@
+[[tools.committed]]
+version = "v1.1.10"
+backend = "aqua:crate-ci/committed"
+"platforms.linux-x64" = { checksum = "sha256:b6b5fbd868844aafb1b2603667965f95a1fda0e613458341ac16acba8a7ead48", url = "https://github.com/crate-ci/committed/releases/download/v1.1.10/committed-v1.1.10-x86_64-unknown-linux-musl.tar.gz"}
+"platforms.macos-arm64" = { checksum = "sha256:533fada45d3f9d513365dd3448fe2e2e1eb7e95b7390f86f90bc27748cca902d", url = "https://github.com/crate-ci/committed/releases/download/v1.1.10/committed-v1.1.10-x86_64-apple-darwin.tar.gz"}
+"platforms.macos-x64" = { checksum = "sha256:533fada45d3f9d513365dd3448fe2e2e1eb7e95b7390f86f90bc27748cca902d", url = "https://github.com/crate-ci/committed/releases/download/v1.1.10/committed-v1.1.10-x86_64-apple-darwin.tar.gz"}
+"platforms.windows-x64" = { checksum = "sha256:c856f30a27f3f014a420bc160b6fab9368c16cde770cb8c747149a1287890bce", url = "https://github.com/crate-ci/committed/releases/download/v1.1.10/committed-v1.1.10-x86_64-pc-windows-msvc.zip"}
+
 [[tools.typos]]
 version = "v1.42.0"
 backend = "aqua:crate-ci/typos"
