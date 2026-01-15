@@ -5,6 +5,9 @@
 
 min_version = "2026.1.0"
 
+[tools]
+typos = "v1.42.0"
+
 [env]
 # NOTE: Common configuration variables should begin with "MENV_"
 #       and are intended for consistent use in tasks at runtime!
